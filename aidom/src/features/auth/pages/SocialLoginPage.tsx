@@ -1,19 +1,26 @@
-import { exchangeCode } from "../api/authApi";
-import { useAuthStore } from "../../../store/authStore";
+// import { exchangeCode } from "../api/authApi";
+// import { useAuthStore } from "../../../store/authStore";
+import { useNavigate } from "react-router-dom";
 
 export default function SocialLoginPage() {
-  const { setTokens } = useAuthStore();
+  // const { setTokens } = useAuthStore();
 
-  const handleKakaoLogin = async () => {
-    const code = "임시인가코드";
+  // const handleKakaoLogin = async () => {
+  //   const code = "임시인가코드";
 
-    const result = await exchangeCode({
-      code,
-    });
+  //   const result = await exchangeCode({
+  //     code,
+  //   });
 
-    setTokens(result.accessToken, result.refreshToken);
+  //   setTokens(result.accessToken, result.refreshToken);
 
-    console.log(result);
+  //   console.log(result);
+  // };
+
+  const navigate = useNavigate();
+
+  const handleKakaoLogin = () => {
+    navigate("/signup");
   };
 
   return (

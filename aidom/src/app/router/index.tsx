@@ -2,6 +2,7 @@ import { createBrowserRouter } from "react-router-dom";
 
 import SocialLoginPage from "../../features/auth/pages/SocialLoginPage";
 import SignupPage from "../../features/auth/pages/SignupPage";
+import OnboardingPage from "../../features/auth/pages/OnboardingPage";
 
 import HomePage from "../../features/home/pages/HomePage";
 
@@ -26,6 +27,11 @@ export const router = createBrowserRouter([
   {
     path: "/signup",
     element: <SignupPage />,
+  },
+
+  {
+    path: "/onboarding",
+    element: <OnboardingPage />,
   },
 
   {
