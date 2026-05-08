@@ -1,6 +1,6 @@
 import { createBrowserRouter } from "react-router-dom";
 
-import LoginPage from "../../features/auth/pages/LoginPage";
+import SocialLoginPage from "../../features/auth/pages/SocialLoginPage";
 import SignupPage from "../../features/auth/pages/SignupPage";
 
 import HomePage from "../../features/home/pages/HomePage";
@@ -20,7 +20,7 @@ export const router = createBrowserRouter([
 
   {
     path: "/login",
-    element: <LoginPage />,
+    element: <SocialLoginPage />,
   },
 
   {
