@@ -7,6 +7,8 @@ export default function BottomNav() {
 
   const isHome = location.pathname === "/";
 
+  const isSearch = location.pathname === "/map";
+
   return (
     <div
       className="
@@ -29,8 +31,11 @@ export default function BottomNav() {
         />
       </button>
 
-      <button onClick={() => navigate("/search")}>
-        <img src="/icons/SearchOff.svg" alt="search" />
+      <button onClick={() => navigate("/map")}>
+        <img
+          src={isSearch ? "/icons/SearchOn.svg" : "/icons/SearchOff.svg"}
+          alt="search"
+        />
       </button>
 
       <button onClick={() => navigate("/mypage")}>
