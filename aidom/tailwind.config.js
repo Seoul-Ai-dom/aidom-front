@@ -7,11 +7,12 @@ export default {
       colors: {
         brand: {
           primary: "#F6C000",
-          secondary: "#4E3A00",
-          bg: "#F7F6DC",
-          surface: "#F5F2D8",
-          input: "#ECE9D5",
-          border: "#A68D43",
+          secondary: "#5A4700",
+          bg: "#F7F4D8",
+          surface: "#F3F0D2",
+          input: "#ECE8D5",
+          border: "#786100",
+          page: "#F4F4F4",
         },
       },
 
@@ -19,8 +20,57 @@ export default {
         pretendard: ["Pretendard", "sans-serif"],
       },
 
+      fontSize: {
+        hero: [
+          "28px",
+          {
+            lineHeight: "140%",
+            fontWeight: "700",
+          },
+        ],
+
+        title: [
+          "22px",
+          {
+            lineHeight: "140%",
+            fontWeight: "700",
+          },
+        ],
+
+        body: [
+          "16px",
+          {
+            lineHeight: "150%",
+            fontWeight: "500",
+          },
+        ],
+
+        caption: [
+          "14px",
+          {
+            lineHeight: "140%",
+            fontWeight: "500",
+          },
+        ],
+
+        button: [
+          "18px",
+          {
+            lineHeight: "100%",
+            fontWeight: "700",
+          },
+        ],
+      },
+
       borderRadius: {
-        mobile: "16px",
+        card: "28px",
+        button: "20px",
+        input: "16px",
+        nav: "32px",
+      },
+
+      spacing: {
+        safe: "24px",
       },
     },
   },

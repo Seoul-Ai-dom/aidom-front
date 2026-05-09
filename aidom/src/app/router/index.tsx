@@ -5,6 +5,7 @@ import SignupPage from "../../features/auth/pages/SignupPage";
 import OnboardingPage from "../../features/auth/pages/OnboardingPage";
 
 import HomePage from "../../features/home/pages/HomePage";
+import RecommendPage from "../../features/home/pages/RecommendPage";
 
 import MapPage from "../../features/facility/pages/MapPage";
 import FacilityDetailPage from "../../features/facility/pages/FacilityDetailPage";
@@ -17,6 +18,11 @@ export const router = createBrowserRouter([
   {
     path: "/",
     element: <HomePage />,
+  },
+
+  {
+    path: "/recommend",
+    element: <RecommendPage />,
   },
 
   {
