@@ -2,6 +2,7 @@ import { createBrowserRouter } from "react-router-dom";
 
 import LoginPage from "../../features/auth/pages/LoginPage";
 import SignupPage from "../../features/auth/pages/SignupPage";
+import KakaoCallbackPage from "../../features/auth/pages/KakaoCallbackPage";
 
 import HomePage from "../../features/home/pages/HomePage";
 
@@ -26,6 +27,11 @@ export const router = createBrowserRouter([
   {
     path: "/signup",
     element: <SignupPage />,
+  },
+
+  {
+    path: "/auth/callback",
+    element: <KakaoCallbackPage />,
   },
 
   {

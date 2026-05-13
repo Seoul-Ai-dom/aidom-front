@@ -7,15 +7,15 @@ interface AuthState {
 }
 
 export const useAuthStore = create<AuthState>((set) => ({
-  accessToken: null,
+  accessToken: localStorage.getItem("accessToken"),
 
-  setToken: (token) =>
-    set({
-      accessToken: token,
-    }),
+  setToken: (token) => {
+    localStorage.setItem("accessToken", token);
+    set({ accessToken: token });
+  },
 
-  logout: () =>
-    set({
-      accessToken: null,
-    }),
+  logout: () => {
+    localStorage.removeItem("accessToken");
+    set({ accessToken: null });
+  },
 }));
